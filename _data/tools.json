@@ -1,4 +1,5 @@
 [
+  
   {
     "category": "Network Tools",
     "description": "Preview your webcam in your browser and verify that the camera works before joining a video call.",
@@ -6511,6 +6512,13 @@
     "category": "Pets / Animal Care",
     "pricing": "Free",
     "description": "Free dog care resource with breed profiles, training and feeding guides, and a dog food calculator for portioning meals by weight.",
+    "featured": false
+  },
+{"name": "FontsGenOnline",
+    "url": "https://fontsgenonline.com/",
+    "description": "Free multilingual font generator with 13 language tools and 150+ styles per tool for copy-paste text and PNG downloads.",
+    "category": "Design Tools",
+    "pricing": "Free",
     "featured": false
   }
 ]
